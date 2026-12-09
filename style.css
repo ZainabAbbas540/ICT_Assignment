@@ -1,0 +1,238 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- Base (element selectors) ---------- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  color: #1f2937;
+  background-color: #eef2f7;
+}
+
+p {
+  margin: 0 0 0.9rem;
+}
+
+h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  color: #0b2545;
+  font-size: 1.6rem;
+  border-bottom: 3px solid #c9a227;
+  display: inline-block;
+}
+
+h3 {
+  margin: 0 0 0.75rem;
+  color: #13315c;
+  font-size: 1.15rem;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  padding: 2.5rem 1.5rem 0;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #0b2545 0%, #13315c 100%);
+}
+
+#main-title {
+  margin: 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+#main-title .subtitle {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: rgb(201, 162, 39);
+}
+
+.tagline {
+  margin: 0.8rem 0 1.6rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.nav-link {
+  padding: 0.55rem 1.4rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-link:hover {
+  color: #0b2545;
+  background-color: #c9a227;
+}
+
+/* ---------- Layout and content cards ---------- */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 1rem;
+}
+
+.card {
+  margin: 0 0 2rem;
+  padding: 2rem;
+  background-color: white;
+  border: 1px solid #d3dce8;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(11, 37, 69, 0.08);
+}
+
+.about-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.profile-photo {
+  flex-shrink: 0;
+  width: 240px;
+  height: 320px;
+  object-fit: cover;
+  border: 4px solid #13315c;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+/* ---------- Courses table ---------- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.course-table caption {
+  padding-bottom: 0.7rem;
+  text-align: left;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.course-table th,
+.course-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border: 1px solid #cbd5e1;
+}
+
+.course-table th {
+  color: white;
+  background-color: #13315c;
+}
+
+.course-table tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.course-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.course-table tbody tr:hover {
+  background-color: #fdf6dc;
+}
+
+/* ---------- Skills and contact ---------- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.skills-list {
+  margin: 0;
+  padding-left: 1.4rem;
+  list-style-type: square;
+}
+
+.skills-list li {
+  margin-bottom: 0.45rem;
+  padding-left: 0.3rem;
+}
+
+.skills-list li::marker {
+  color: #c9a227;
+}
+
+.text-link {
+  color: #1d4ed8;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.text-link:hover {
+  color: #c9a227;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 1.4rem 1rem;
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  background-color: #0b2545;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  #main-title {
+    font-size: 1.8rem;
+  }
+
+  .about-layout,
+  .contact-layout {
+    display: block;
+  }
+
+  .profile-photo {
+    display: block;
+    margin: 0 auto 1.5rem;
+  }
+
+  .contact-layout > div + div {
+    margin-top: 1.5rem;
+  }
+
+  .card {
+    padding: 1.4rem;
+  }
+
+  .course-table th,
+  .course-table td {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .nav-link {
+    padding: 0.5rem 0.9rem;
+  }
+}
